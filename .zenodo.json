@@ -1,0 +1,27 @@
+{
+  "title": "Prevalent Super-Logarithmic Weyl Remainder Bounds in Negative Curvature",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-28",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    }
+  ],
+  "description": "<p>Let M be a closed smooth manifold of dimension d ≥ 2. Outside a single Haar-null Borel set of smooth metrics of strictly negative sectional curvature, the remainder in the counting function of √(−Δ<sub>g</sub>) is O<sub>g</sub>(λ<sup>d−1</sup> exp(−(log λ)<sup>1/4</sup>)) at all sufficiently large real frequencies. In particular, the same metrics admit a saving of (log λ)<sup>−A</sup> for every A &gt; 0. We estimate a fourth moment of a frequency-localized wave trace. When two pairs of geodesics have nearly the same projected image, repeated subarcs reduce their total Jacobian weight. For the other pairs, a localized metric variation separates the phases. Applying both estimates to the forcing in the wave equation allows propagation to time exp((log λ)<sup>1/4</sup>) with a fixed number of transport coefficients.</p>",
+  "keywords": [
+    "Weyl law",
+    "spectral remainder",
+    "negative curvature",
+    "prevalence",
+    "wave trace",
+    "geodesic flow"
+  ]
+}

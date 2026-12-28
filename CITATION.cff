@@ -1,0 +1,29 @@
+cff-version: "1.2.0"
+message: "Please cite the paper in preferred-citation when using the manuscript or the companion checks."
+type: software
+title: "Prevalent Super-Logarithmic Weyl Remainder Bounds in Negative Curvature"
+version: "1.0.0"
+date-released: "2026-12-28"
+repository-code: "https://github.com/zxcipo753/prevalent-superlogarithmic-weyl-remainder-negative-curvature"
+authors:
+  - family-names: "Peng"
+    given-names: "Qian"
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - family-names: "Wu"
+    given-names: "Peiwei"
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+preferred-citation:
+  type: article
+  title: "Prevalent Super-Logarithmic Weyl Remainder Bounds in Negative Curvature"
+  year: 2026
+  date-released: "2026-12-28"
+  version: "1.0.0"
+  authors:
+    - family-names: "Peng"
+      given-names: "Qian"
+      email: "qianpeng@student.unimelb.edu.au"
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+    - family-names: "Wu"
+      given-names: "Peiwei"
+      orcid: "https://orcid.org/0009-0008-3096-1669"
